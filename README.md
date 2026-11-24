@@ -21,6 +21,11 @@ jadwal belajar
 - JavaScript
 - JSON
 - README
+## Skor Lighthouse
+- Performance : 99;96;96;91
+- Accesbillity : 98;95;96;90
+- Best Practices: 96;95;96;90
+- SEO : 80;100;96;100
 ## Tautan
 - Website: menyusul setelah *deploy* ke Vercel
 - Dibuat oleh: Suci Setyo Putri, SMK Brantas Karangkates
